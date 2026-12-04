@@ -104,6 +104,7 @@ pre#songContent {
     <button class="sub-btn" onclick="showSubTab('easter')" style="padding: 8px; margin: 2px;">Пасха</button>
     <button class="sub-btn" onclick="showSubTab('harvest')" style="padding: 8px; margin: 2px;">Жнива</button>
     <button class="sub-btn" onclick="showSubTab('baptism')" style="padding: 8px; margin: 2px;">Хрещення</button>
+    <button class="sub-btn" onclick="showSubTab('christmas')" style="padding: 8px; margin: 2px;">Різдво</button>
   </div>
 
   <input type="text" id="search" placeholder="Пошук пісні за назвою..." onkeyup="searchSongs()">
@@ -134,6 +135,57 @@ pre#songContent {
 <script>
 
 const songs = {
+
+"День Різдва":  {
+type: "general",
+subType: "christmas",
+text: ` 
+
+1 куплет: 
+C Em Dm G                                                                 
+Ніч покрила землю тихим покривалом теплих снів 
+C Am F G                                                                     
+Знову місяць прокотився серед гір серед долин 
+Am F G C G                                                      
+І одна яскрава зірка засвітилась уночі 
+F C F G                                                                         
+На землі Господь з'явився став людиною як ми 
+
+
+Приспів: 
+C Am Dm G                                                                           
+День Різдва День Різдва Свого Сина Бог послав 
+C Am Dm G                                                                            
+День Різдва День Різдва мир і радість дарував 
+F G Em  E/G# Am                                        
+Будем співами вітать Ісуса прославлять 
+F G                                            
+День Різдва День Різдва
+
+
+2 куплет: 
+C Em Dm G                                                                       
+Про народження Ісуса ангел Божий сповістив 
+C Am F G                                                                     
+Хор небесний з похвалами ніс Христу славетний гімн 
+Am F G C G                  
+Мудреці прийшли зі сходу щоб побачити Дитя 
+F C F G                                                                     
+І вклонитись перед Богом прославляючи Царя 
+
+
+3 куплет: 
+C Em Dm G                                                                        
+Нелегкі випробування у Ісуса на шляху 
+C Am F G                                                                     
+Шлях прославлений величний випало пройти Йому
+Am F G C G                                               
+Та сім'я Його не знає, що готує доля їм 
+F C F G                                                                        
+І Марія спочиває з дорогим Дитям своїм. `
+},
+
+
 "Ти з нами Бог":  {
 type: "youth",
 text: ` 
@@ -251,6 +303,7 @@ F# Hm
 Усі народи в тобі зійдуться,
 Прославлять Спаса за Його кров.`
 },
+
 "Хіба ти не чув - Спаситель прийшов":  {
 type: "general",
 text: ` 
